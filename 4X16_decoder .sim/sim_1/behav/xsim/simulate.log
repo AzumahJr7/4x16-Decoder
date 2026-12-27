@@ -1,0 +1,4 @@
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+Test done: 0 errors
+$finish called at time : 320 ns : File "M:/ece230Vivado/Personal Projects/Personal Projects.srcs/sim_1/new/decoder_4x16_tb.sv" Line 83

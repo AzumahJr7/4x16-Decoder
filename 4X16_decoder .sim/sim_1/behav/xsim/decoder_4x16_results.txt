@@ -1,0 +1,36 @@
+=============================================================
+                   4x16 Decoder Results                       
+===============================================================
+A = 0000 gave Y = 0001 , expected = 0001 , PASS
+All 16 cases passed
+A = 0001 gave Y = 0002 , expected = 0002 , PASS
+All 16 cases passed
+A = 0010 gave Y = 0004 , expected = 0004 , PASS
+All 16 cases passed
+A = 0011 gave Y = 0008 , expected = 0008 , PASS
+All 16 cases passed
+A = 0100 gave Y = 0010 , expected = 0010 , PASS
+All 16 cases passed
+A = 0101 gave Y = 0020 , expected = 0020 , PASS
+All 16 cases passed
+A = 0110 gave Y = 0040 , expected = 0040 , PASS
+All 16 cases passed
+A = 0111 gave Y = 0080 , expected = 0080 , PASS
+All 16 cases passed
+A = 1000 gave Y = 0100 , expected = 0100 , PASS
+All 16 cases passed
+A = 1001 gave Y = 0200 , expected = 0200 , PASS
+All 16 cases passed
+A = 1010 gave Y = 0400 , expected = 0400 , PASS
+All 16 cases passed
+A = 1011 gave Y = 0800 , expected = 0800 , PASS
+All 16 cases passed
+A = 1100 gave Y = 1000 , expected = 1000 , PASS
+All 16 cases passed
+A = 1101 gave Y = 2000 , expected = 2000 , PASS
+All 16 cases passed
+A = 1110 gave Y = 4000 , expected = 4000 , PASS
+All 16 cases passed
+A = 1111 gave Y = 8000 , expected = 8000 , PASS
+All 16 cases passed
+Test done: 0 errors
